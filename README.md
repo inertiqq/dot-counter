@@ -18,11 +18,14 @@ because apparently counting dots needs automation
 - Python 3
 - OpenCV
 - Pillow
+
 dependencies installation:
+
 ```pip install opencv-python Pillow```
 
 ## how to run
 ```python main.py```
+
 that's it, you now have an image full of dots and a silly program that does stuff with it
 
 ## how it works
